@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#eeeae1"><meta name="description" content="Check a direct Solana payment against a dollar invoice with a finalized transfer and a timestamped CoinGecko price.">
+  <title>Bench Receipt · SOL invoice checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="shell mast"><a class="brand" href="./"><i class="mark" aria-hidden="true"></i>Bench Receipt</a><span>WESTCOINS RESEARCH</span></div></header>
+  <main class="shell">
+    <section class="intro"><div><p class="kicker"><i></i> SOLANA PAYMENT DESK</p><h1>Check a payment.</h1>
+    <p class="deck">Match a SOL transfer to your shop’s invoice using the price at the time of payment.</p></div></section>
+    <div class="desk">
+      <section class="entry" aria-labelledby="entryTitle"><div class="section-head"><h2 id="entryTitle">Invoice details</h2><button id="example" class="text-button" type="button">Load example</button></div>
+        <form id="checkForm" novalidate>
+          <label for="amount">Invoice total</label><div class="amount-wrap"><span>$</span><input id="amount" inputmode="decimal" autocomplete="off" required><small>USD</small></div>
+          <label for="recipient">Expected recipient wallet</label><input id="recipient" autocomplete="off" spellcheck="false" required><p class="hint">Use the receiving address from your own invoice.</p>
+          <label for="signature">Transaction link or signature</label><input id="signature" autocomplete="off" spellcheck="false" required><p class="hint">Solana Explorer, Solscan, or a mainnet signature.</p>
+          <button class="primary" type="submit" id="check">Check receipt <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="scope">One direct SOL transfer per receipt. Read-only. No wallet connection.</p>
+      </section>
+      <div class="tray"><section class="ticket" id="ticket" aria-live="polite" aria-atomic="true" aria-label="Receipt result">
+        <div class="ticket-head"><span>PAYMENT RECEIPT</span><span id="evidenceKind">MAINNET</span></div>
+        <div id="status"><p>Reading the example…</p></div>
+        <div id="receiptBody" hidden>
+          <div class="figure"><span>Estimated value received</span><strong id="value"></strong></div>
+          <dl class="summary"><div><dt>Invoice total</dt><dd id="total"></dd></div><div><dt id="differenceLabel">Above invoice</dt><dd id="difference"></dd></div><div><dt>SOL received</dt><dd id="sol"></dd></div></dl>
+          <div class="ticket-foot"><span id="receiptSource"></span><button type="button" id="print" class="text-button">Print receipt</button></div>
+        </div>
+      </section></div>
+    </div>
+    <section class="evidence" id="evidencePanel" hidden><div class="section-head"><h2>Receipt evidence</h2><span id="mode"></span></div>
+      <div class="evidence-grid">
+        <article><p class="kicker">01 / TRANSFER</p><h3>Finalized on Solana</h3><p id="chainTime"></p><p id="fullWallet" class="address"></p><p id="printSignature" class="address"></p><a id="explorer" target="_blank" rel="noopener noreferrer">Open transaction ↗</a></article>
+        <article><p class="kicker">02 / VALUATION</p><h3>Price by CoinGecko</h3><p id="rate"></p><p id="age"></p><a id="prices" target="_blank" rel="noopener noreferrer">Open price observations ↗</a></article>
+      </div><button id="refresh" class="text-button refresh" type="button">Recheck with live sources</button>
+    </section>
+    <details><summary>How the check works</summary><p>Bench Receipt checks that the transfer succeeded, reached finality and sent native SOL to the wallet you entered. It multiplies the SOL received by the most recent available CoinGecko USD price at or before the block time and rounds to the nearest cent. Quotes older than 65 minutes require review.</p><p>The dollar figure is a market estimate. A matching transfer can be presented more than once. Check the signature against your shop records before marking an invoice paid. The example uses a public transfer with a fictional service deposit.</p></details>
+  </main>
+  <footer class="shell"><span>Bench Receipt · Westcoins Research</span><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer">Market data by CoinGecko ↗</a></footer>
+  <script type="module" src="app.mjs"></script>
+</body></html>

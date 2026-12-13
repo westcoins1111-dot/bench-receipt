@@ -1,0 +1,203 @@
+{
+  "capturedAt": "2026-12-13T22:24:08.382Z",
+  "endpoint": "https://solana-rpc.publicnode.com",
+  "tx": {
+    "blockTime": 1797200138,
+    "meta": {
+      "computeUnitsConsumed": 450,
+      "costUnits": 1784,
+      "err": null,
+      "fee": 9500,
+      "innerInstructions": [],
+      "logMessages": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success"
+      ],
+      "postBalances": [
+        0,
+        700346219,
+        1,
+        1
+      ],
+      "postTokenBalances": [],
+      "preBalances": [
+        700355719,
+        0,
+        1,
+        1
+      ],
+      "preTokenBalances": [],
+      "rewards": [],
+      "status": {
+        "Ok": null
+      }
+    },
+    "slot": 481171839,
+    "transaction": {
+      "message": {
+        "accountKeys": [
+          {
+            "pubkey": "6rPDvXXLv5i8AwfGaJTezkNtBuTaGytwhNKfWdoX2jvt",
+            "signer": true,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "HgZxjkMYrTTuVAfrVbaiMm9Vwe2zH2SSCEAJ7Ezpn5sz",
+            "signer": false,
+            "source": "transaction",
+            "writable": true
+          },
+          {
+            "pubkey": "11111111111111111111111111111111",
+            "signer": false,
+            "source": "transaction",
+            "writable": false
+          },
+          {
+            "pubkey": "ComputeBudget111111111111111111111111111111",
+            "signer": false,
+            "source": "transaction",
+            "writable": false
+          }
+        ],
+        "addressTableLookups": [],
+        "instructions": [
+          {
+            "accounts": [],
+            "data": "K3gbSP",
+            "programId": "ComputeBudget111111111111111111111111111111",
+            "stackHeight": 1
+          },
+          {
+            "accounts": [],
+            "data": "3ay2hEw4e3yH",
+            "programId": "ComputeBudget111111111111111111111111111111",
+            "stackHeight": 1
+          },
+          {
+            "parsed": {
+              "info": {
+                "destination": "HgZxjkMYrTTuVAfrVbaiMm9Vwe2zH2SSCEAJ7Ezpn5sz",
+                "lamports": 700346219,
+                "source": "6rPDvXXLv5i8AwfGaJTezkNtBuTaGytwhNKfWdoX2jvt"
+              },
+              "type": "transfer"
+            },
+            "program": "system",
+            "programId": "11111111111111111111111111111111",
+            "stackHeight": 1
+          }
+        ],
+        "recentBlockhash": "A7pkCmgYM19YuEtx7EWxbzizdq8m4X4DFHyWy1YyJjZt"
+      },
+      "signatures": [
+        "4WuFTJXzKSCxwfpSuADRcWHEHe2MszFEYQZwdD2Ndzhvasev3Dnqynvc4qCdvb4YD2BBfukC4XXcsWmbcfzxaTvh"
+      ]
+    },
+    "transactionIndex": 63,
+    "version": 0
+  },
+  "prices": [
+    [
+      1797193200000,
+      57.85232186503638
+    ],
+    [
+      1797193500000,
+      57.968270745128024
+    ],
+    [
+      1797193800000,
+      57.952146780322025
+    ],
+    [
+      1797194100000,
+      57.89314862414514
+    ],
+    [
+      1797194400000,
+      57.98871231889907
+    ],
+    [
+      1797194700000,
+      57.94269037323887
+    ],
+    [
+      1797195000000,
+      57.970831015224924
+    ],
+    [
+      1797195300000,
+      57.96980745237512
+    ],
+    [
+      1797195600000,
+      57.96950474379821
+    ],
+    [
+      1797195900000,
+      57.97144499630842
+    ],
+    [
+      1797196200000,
+      58.02685618008092
+    ],
+    [
+      1797196500000,
+      57.961353941905536
+    ],
+    [
+      1797196800000,
+      57.94285187685139
+    ],
+    [
+      1797197100000,
+      57.8792594386676
+    ],
+    [
+      1797197400000,
+      57.84133907872967
+    ],
+    [
+      1797197700000,
+      57.800698485702156
+    ],
+    [
+      1797198000000,
+      57.78577255769502
+    ],
+    [
+      1797198300000,
+      57.79785229763274
+    ],
+    [
+      1797198600000,
+      57.70097970668895
+    ],
+    [
+      1797198900000,
+      57.71851182950997
+    ],
+    [
+      1797199200000,
+      57.70280178178077
+    ],
+    [
+      1797199500000,
+      57.656550557479335
+    ],
+    [
+      1797199800000,
+      57.56179068295681
+    ],
+    [
+      1797200100000,
+      57.416568928742294
+    ]
+  ]
+}
