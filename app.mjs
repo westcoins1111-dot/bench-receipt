@@ -20,7 +20,7 @@ function clearResult() {
 }
 function result(payment, quote, due, saved) {
   const {valueCents,difference} = compare(payment,quote,due);
-  status(difference >= 0 ? 'Invoice covered' : 'Payment is short', 'Finalized SOL transfer to the expected wallet.', difference < 0);
+  status(difference >= 0 ? 'Transfer value covers entered amount' : 'Transfer value is short', 'Finalized SOL transfer to the expected wallet.', difference < 0);
   $('evidenceKind').textContent = saved ? 'SAVED EXAMPLE' : 'LIVE CHECK';
   $('value').textContent = money(valueCents);
   $('total').textContent = money(due);

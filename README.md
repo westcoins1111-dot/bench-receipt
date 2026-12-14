@@ -11,7 +11,7 @@ The example pairs a fictional $40 piano-service deposit with an unrelated public
 1. Open the app. The example works from the saved Solana and CoinGecko responses.
 2. Set the invoice to $42.50 and press **Check receipt**. The receipt shows **$2.29 still due**.
 3. Use **Recheck with live sources** to query the providers, or paste your own mainnet transaction, enter the receiving address from your invoice and check the result. The merchant supplies the expected address independently.
-4. Open the transaction and price observations to inspect the evidence. **Print receipt** includes the full signature and recipient for reconciliation.
+4. Open the transaction and price observations to inspect the evidence. **Print receipt** includes the full signature, recipient and reminder to check prior receipts before marking an invoice paid. The same $40.21 transfer also covers an entered amount of $35. Confirm which invoice it belongs to in your shop records.
 
 ![Example invoice and receipt](docs/receipt.png)
 ![Invoice with a remaining balance](docs/short.png)
