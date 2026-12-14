@@ -4,6 +4,10 @@ A repair shop quotes its work in dollars. A customer sends SOL and gives the sho
 
 [Open the app](https://westcoins1111-dot.github.io/bench-receipt/)
 
+### Workshop usability trial
+
+Give someone unfamiliar with crypto [the $42.50 workshop invoice](https://westcoins1111-dot.github.io/bench-receipt/?case=workshop). Ask them to read the receipt and decide whether to mark the invoice paid. Let them answer before offering help. Record their first answer, elapsed time, and any point where they asked for help. No wallet, transaction, or personal details are needed. The receipt uses the saved provider data. This is a test protocol awaiting participant observations.
+
 ## Try the fictional service deposit
 
 The example pairs a fictional $40 piano-service deposit with an unrelated public mainnet transfer. It does not identify a real merchant, sale or customer. The transfer delivered 0.700346219 SOL. CoinGecko observed a price of $57.416568928742294 per SOL 38 seconds before the block. The resulting estimate is $40.21.

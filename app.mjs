@@ -6,6 +6,7 @@ const utc = time => new Date(time).toISOString().replace('T',' ').replace('.000Z
 const sampleRequest = fetch('./data/example.json').then(r => r.ok ? r.json() : null).catch(() => null);
 let revision = 0;
 let exampleMode = true;
+const workshopCase = new URLSearchParams(location.search).get('case') === 'workshop';
 
 function status(title, message, attention=false) {
   const h = document.createElement('h3'), p = document.createElement('p');
@@ -66,7 +67,7 @@ async function check() {
 }
 function loadExample() {
   exampleMode = true;
-  $('amount').value = '40.00';
+  $('amount').value = workshopCase ? '42.50' : '40.00';
   $('recipient').value = exampleRecipient;
   $('signature').value = explorerLink(exampleSignature);
   return check();
@@ -87,4 +88,8 @@ $('checkForm').addEventListener('input',event => {
 $('example').addEventListener('click',loadExample);
 $('refresh').addEventListener('click',checkLive);
 $('print').addEventListener('click',() => window.print());
+if (workshopCase) {
+  document.querySelector('.intro h1').textContent = 'Would you mark this paid?';
+  document.querySelector('.deck').textContent = 'A piano workshop invoiced $42.50 for a service deposit. Read the receipt below. How much is still due, and what would you tell the customer?';
+}
 void loadExample();
